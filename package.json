@@ -1,0 +1,15 @@
+{
+  "name": "ara1489-brazilian-space-notebook",
+  "version": "1.0.0",
+  "description": "Brazilian Space Notebook (Caderno Espacial Brasileiro): local notebook for the Brazilian space program — INPE, Alcantara and Barreira do Inferno entries, orbit regimes, equatorial rotation assist and notebook gaps. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
